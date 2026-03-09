@@ -1,0 +1,10 @@
+fun isEven(n: Int): Boolean {
+    return n == 0
+}
+
+fun main(): Unit {
+    var a: Boolean = isEven(4)
+    var b: Boolean = isEven(3)
+    println(a)
+    println(b)
+}

@@ -1,0 +1,12 @@
+fun countdown(n: Int): Unit {
+    if (n <= 0) {
+        println(n)
+    } else {
+        println(n)
+        countdown(n - 1)
+    }
+}
+
+fun main(): Unit {
+    countdown(5)
+}

@@ -1,0 +1,9 @@
+fun add(a: Int, b: Int): Int {
+    return a + b
+}
+
+fun main(): Unit {
+    var x: Int = add(3, 4)
+    var y: Int = x * 2
+    println(y)
+}

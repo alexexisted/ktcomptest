@@ -62,6 +62,7 @@ expression
     : IDENTIFIER LPAREN argumentList RPAREN             # FunctionCallExpr
     | primary                                           # PrimaryExpr
     | NOT expression                                    # NotExpr
+    | MINUS expression                                  # NegateExpr
     | expression (MULT | DIV | MOD) expression          # MulDivExpr
     | expression (PLUS | MINUS) expression              # AddSubExpr
     | expression (LT | GT | LE | GE) expression         # ComparisonExpr

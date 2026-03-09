@@ -1,0 +1,8 @@
+fun add(a: Int, b: Int): Int {
+    return a + b
+}
+
+fun main(): Unit {
+    var result: Int = 5
+    println(result)
+}

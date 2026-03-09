@@ -1,0 +1,20 @@
+fun isEven(n: Int): Boolean {
+    if (n == 0) {
+        return true
+    } else {
+        return isOdd(n - 1)
+    }
+}
+
+fun isOdd(n: Int): Boolean {
+    if (n == 0) {
+        return false
+    } else {
+        return isEven(n - 1)
+    }
+}
+
+fun main(): Unit {
+    var r: Boolean = isEven(4)
+    println(r)
+}

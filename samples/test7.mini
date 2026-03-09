@@ -1,0 +1,12 @@
+fun double(n: Int): Int {
+    return n * 2
+}
+
+fun quadruple(n: Int): Int {
+    return double(n * 2)
+}
+
+fun main(): Unit {
+    var result: Int = quadruple(3)
+    println(result)
+}

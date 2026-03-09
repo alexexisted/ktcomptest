@@ -1,0 +1,70 @@
+fun factorial(n: Int): Int {
+    if (n <= 1) {
+        return 1
+    } else {
+        return n * factorial(n - 1)
+    }
+}
+
+fun clamp(value: Int, minVal: Int, maxVal: Int): Int {
+    if (value < minVal) {
+        return minVal
+    } else {
+        if (value > maxVal) {
+            return maxVal
+        } else {
+            return value
+        }
+    }
+}
+
+fun isPositive(n: Int): Boolean {
+    if (n > 0) {
+        return true
+    } else {
+        return false
+    }
+}
+
+fun countdown(n: Int): Unit {
+    if (n <= 0) {
+        println(n)
+    } else {
+        println(n)
+        countdown(n - 1)
+    }
+}
+
+fun main(): Unit {
+    var a: Int = factorial(5)
+    println(a)
+
+    var b: Int = clamp(10, 1, 5)
+    println(b)
+
+    var c: Boolean = isPositive(3)
+    println(c)
+
+    var x: Int = 5
+    x = x + 1
+    x = x * 2
+    println(x)
+
+    var i: Int = 1
+    while (i < 10) {
+        i = i * 2
+    }
+    println(i)
+
+    countdown(3)
+
+    var s: String = "hello"
+    println(s)
+
+    var d: Boolean = true
+    var e: Boolean = false
+    var f: Boolean = d && e
+    var g: Boolean = d || e
+    println(f)
+    println(g)
+}
